@@ -1,4 +1,4 @@
-# Predicates
+
 
 <details>
 <summary>Introduction to Predicates</summary>
