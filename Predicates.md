@@ -16,6 +16,8 @@ In this example, the `IsCreativePredicate` checks whether an entity is in creati
 
 A total of 21 predicates are defined for now, which are all listed below
 
+### Currently defined Predicates
+
 <details>
 <summary>And Predicate</summary>
 
@@ -372,6 +374,8 @@ The Entity Not Being Ridden Predicate checks whether an entity is not being ridd
 ```
 
 [Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/predicates/EntityNotBeingRiddenPredicate.java)
+
+</details>
 
 <details>
 <summary>Entity Is Vehicle Predicate</summary>
