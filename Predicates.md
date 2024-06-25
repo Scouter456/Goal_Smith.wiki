@@ -1,6 +1,4 @@
-# Predicates
 
-Welcome to the Goal Smith Wiki!
 
 # Goals
 
