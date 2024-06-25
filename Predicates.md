@@ -1,11 +1,8 @@
-
-
-
-<summary>Introduction to Predicates</summary>
+### Introduction to Predicates
 
 Predicates in GoalSmith serve as conditions that determine whether certain actions or goals should be applied to entities within Minecraft. They encapsulate logical checks based on entity attributes, states, or environmental conditions.
 
-## Example Usage
+#### Example Usage
 
 Let's consider an example using the `IsCreativePredicate`:
 
@@ -18,7 +15,6 @@ Let's consider an example using the `IsCreativePredicate`:
 In this example, the `IsCreativePredicate` checks whether an entity is in creative mode. If the entity is in creative mode, the predicate evaluates to true; otherwise, it evaluates to false. Such predicates can be used in conjunction with goal operations to selectively apply behaviors to entities based on their game mode.
 
 A total of 21 predicates are defined for now, which are all listed below
-
 
 <details>
 <summary>And Predicate</summary>
