@@ -56,10 +56,10 @@ The Goal Data defines the entity to target and specifies the operations for addi
 
 This example demonstrates how to configure Goal Data with specific parameters for targeting an entity and modifying its goals and attributes.
 
-**Applied to:** Entities that require custom goal and attribute configurations based on the specified operations and additions.
+**Applied to:** Entities that are specified in the Json file under `target_entity` require custom goal and attribute configurations based on the specified operations and additions.
 
 The Json file should be in the following location: `data/<ID>/goalsmith/goaldata`
 
-[Source Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/GoalData.java)
+[Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/GoalData.java)
 
 
