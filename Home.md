@@ -1,6 +1,6 @@
 Welcome to the Goal Smith Wiki!
 
-Goal Smith is a powerful Minecraft mod that allows players to customize the behavior of mobs by adding, removing, or modifying their AI goals. Whether you want to create a mob that prioritizes attacking certain entities, configure specific target goals, or adjust mob attributes, Goal Smith provides the tools to achieve this. Explore the various features and capabilities of Goal Smith through this comprehensive wiki.
+Goal Smith is a Minecraft mod that allows players/datapack makers to customize the behavior of mobs by adding, removing, or modifying their AI goals. Whether you want to create a mob that prioritizes attacking certain entities, configure specific target goals, or adjust mob attributes, Goal Smith provides the tools to achieve this. Explore the various features and capabilities of Goal Smith through this wiki.
 
 **Key Features:**
 
