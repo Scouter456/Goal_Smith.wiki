@@ -1,7 +1,4 @@
-<details>
-<summary>Goal Data</summary>
-
-The Goal Data record defines the entity to target and specifies the operations for adding or modifying the entity's goals and attributes.
+The Goal Data defines the entity to target and specifies the operations for adding or modifying the entity's goals and attributes.
 
 **Parameters Required:**
 
@@ -65,5 +62,4 @@ The Json file should be in the following location: `data/<ID>/goalsmith/goaldata
 
 [Source Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/GoalData.java)
 
-</details>
 
