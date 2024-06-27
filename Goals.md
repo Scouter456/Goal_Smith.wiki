@@ -1747,6 +1747,61 @@ This example demonstrates how to configure an Owner Hurt Target Goal with a spec
 <summary>Tags</summary>
 
 ```
+goalsmith:living_entity
+```
+
+With value all living entities
+
+
+```
+goalsmith:monster
+```
+
+With value all monsters
+
+```
+goalsmith:animal
+```
+
+With value all animals
+
+```
+goalsmith:fish
+```
+
+With value all fish
+
+```
+goalsmith:illager
+```
+
+With value all illagers
+
+```
+goalsmith:ambient
+```
+
+With value all ambient mobs
+
+```
+goalsmith:creature
+```
+
+With value all creatures
+
+```
+goalsmith:misc
+```
+
+With value all misc entities
+
+```
+goalsmith:water_creature
+```
+
+With value all water creatures
+
+```
 goalsmith:allay
 ```
 
