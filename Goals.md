@@ -2,8 +2,7 @@
 
 In this section, we introduce the concept of goals in the context of PathfinderMob behavior.
 
-Goals define specific behaviors that entities (PathfinderMob instances) can perform. E
-ach goal is assigned a `priority`, where lower numbers indicate higher priority.
+Goals define specific behaviors that entities (PathfinderMob instances) can perform. Each goal is assigned a `priority`, where lower numbers indicate higher priority.
 
 Adding or replacing goals is achieved using goal operations, allowing entities to dynamically adjust their behavior.
 
