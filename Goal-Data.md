@@ -2,7 +2,7 @@ The Goal Data defines the entity to target and specifies the operations for addi
 
 **Parameters Required:**
 
--  `target_entity`: The entity type to which the goals and attributes will be applied, identified by its resource location.
+-  `target_type`: The type that should be applied, `specific`, `all` or `tag`
 -  `goal_operations`:(optional value) A list of operations that specify the goals to add or modify.
 -  `target_goal_operations`:(optional value) A list of operations that specify the target goals to add or modify.
 -  `attributes_additions`:(optional value) A list of attribute additions to apply to the target entity.
@@ -11,7 +11,10 @@ The Goal Data defines the entity to target and specifies the operations for addi
 
 ```
 {
-  "target_entity": "minecraft:cow",
+  "target_type": {
+    "target_entity": "minecraft:cow",
+    "type": "goalsmith:specific"
+  },
   "goal_operations": [
     {
       "goal": [
@@ -56,10 +59,11 @@ The Goal Data defines the entity to target and specifies the operations for addi
 
 This example demonstrates how to configure Goal Data with specific parameters for targeting an entity and modifying its goals and attributes.
 
-**Applied to:** Entities that are specified in the Json file under `target_entity` require custom goal and attribute configurations based on the specified operations and additions.
+**Applied to:** Entities that require custom goal and attribute configurations based on the specified operations and additions.
 
 The Json file should be in the following location: `data/<ID>/goalsmith/goaldata`
 
-[Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/GoalData.java)
+[Source Code](https://github.com/Scouter456/Goal_Smith/tree/goal_smith_forge_1.20.1/src/main/java/com/scouter/goalsmith/data/GoalData.java)
 
+</details>
 
