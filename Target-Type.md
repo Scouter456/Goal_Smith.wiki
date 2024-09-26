@@ -1,4 +1,4 @@
-<details>
+
 <summary>Target Type</summary>
 
 The way the data will target entities
@@ -28,4 +28,3 @@ This one will target all entities
 }
 ```
 
-</details>
